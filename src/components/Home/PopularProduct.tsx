@@ -21,7 +21,7 @@ const PopularProduct = () => {
                     <p className="text-sm text-app-text-light">Discover our most popular products</p>
                 </div>
 
-                <Link className="text-sm font-semibold text-app-orange
+                <Link to="/products" className="text-sm font-semibold text-app-orange
                 hover:text-app-orange-dark flex items-center gap-1 transition-colors">
                     Show All <ArrowRightIcon className="size-4"/>
                 </Link>

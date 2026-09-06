@@ -13,6 +13,7 @@ import OrderTracking from './pages/OrderTracking'
 import Login from './pages/Login'
 import Addresses from './pages/Address'
 import ProtectedRoute from './components/ProtectedRoute'
+import Profile from './pages/Profile'
 
 const App = () => {
   return (
@@ -36,6 +37,7 @@ const App = () => {
          <Route path="orders" element={<MyOrders />}/>
          <Route path="orders/:id" element={<OrderTracking />}/>
         <Route path="addresses" element={<Addresses />}/>
+        <Route path="profile" element={<Profile />}/>
         </Route>
 </Route>
 
